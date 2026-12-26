@@ -30,7 +30,7 @@
 
 ## 🌙 About Me
 
-I am a **second-year Computer Engineering student at Balıkesir University**.
+I am a **third-year Computer Engineering student at Balıkesir University**.
 
 I enjoy building systems that are not only functional,  
 but also **clear, scalable, thoughtful and useful in real life**.
