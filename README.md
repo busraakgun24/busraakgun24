@@ -144,6 +144,20 @@ problem → care → structure → solution → impact
 
 ---
 
+## 🕯️ The Wandering Artist
+
+<div align="center">
+
+<a href="https://github.com/busraakgun24/busraakgun24/tree/main/atelier">
+  <img src="https://raw.githubusercontent.com/busraakgun24/busraakgun24/atelier-output/today.gif" width="100%" alt="Animated pixel art: an artist with long wavy hair draws at her desk in a vintage fantasy atelier; the scene changes every day" />
+</a>
+
+<sub><i>A small atelier that lives here. The light, the weather and the garden change every day.</i></sub>
+
+</div>
+
+---
+
 <div align="center">
 
 <br>
