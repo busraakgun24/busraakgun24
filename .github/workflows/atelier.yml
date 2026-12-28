@@ -5,7 +5,7 @@ on:
     - cron: "7 21 * * *"    # 00:07 in Turkey: a new day in the atelier
     - cron: "37 1 * * *"    # 04:37 safety run, in case GitHub skips or delays the first
   push:
-    branches: [main]
+    branches: [main, feature/wandering-artist-atelier]
     paths: ["atelier/**", ".github/workflows/atelier.yml"]
   workflow_dispatch:
     inputs:
