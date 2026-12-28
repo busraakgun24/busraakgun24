@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:211829,45:5D3A78,100:B577D5&text=B%C3%BC%C5%9Fra%20Akg%C3%BCn&fontColor=FFF7ED&fontSize=48&fontAlignY=36&desc=Computer%20Engineering%20Student%20%C2%B7%20Computer%20Vision%20%C2%B7%20Systems%20with%20Soul&descAlignY=58&descSize=16" />
+<picture>
+  <source media="(max-width: 900px)" srcset="https://raw.githubusercontent.com/busraakgun24/busraakgun24/main/assets/banner-mobile.webp" type="image/webp">
+  <img src="https://raw.githubusercontent.com/busraakgun24/busraakgun24/main/assets/banner-desktop.webp" width="100%" alt="Büşra Akgün — Computer Engineering Student · Computer Vision · Systems with Soul">
+</picture>
 
 <br>
 
